@@ -1,0 +1,31 @@
+site_name: Docs
+
+copyright: Copyright &copy; 2025 Your Name. All rights reserved.
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Formatting Guide: format.md
+
+theme:
+  name: readthedocs
+  locale: en
+  highlightjs: true
+  hljs_languages:
+    - yaml
+    - rust
+    - python
+    - c
+    - c++
+    - java
+    - python
+    - bash
+    - json
+    - md
+    - yaml
+
+extra_css:
+  - css/custom.css
+
+extra_javascript:
+  - js/copy-code.js
