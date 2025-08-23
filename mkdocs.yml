@@ -24,6 +24,11 @@ theme:
     - md
     - yaml
 
+markdown_extensions:
+  - footnotes
+  - pymdownx.extra
+  - admonition
+
 extra_css:
   - css/custom.css
 

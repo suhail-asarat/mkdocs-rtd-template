@@ -20,6 +20,7 @@ pathspec==0.12.1
 python-dateutil==2.9.0.post0
 six==1.17.0
 watchdog==6.0.0
+pymdown-extensions==10.16.1
 
 # Deployment (GitHub Pages)
 ghp-import==2.1.0
