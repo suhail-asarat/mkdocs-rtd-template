@@ -243,6 +243,154 @@ nav:
 
 ---
 
+## Admonitions (Info Boxes)
+
+MkDocs supports admonitions for creating styled info boxes, warnings, tips, and notes.
+
+### Basic Admonitions
+
+```markdown
+!!! note
+    This is a note admonition.
+
+!!! tip
+    This is a helpful tip!
+
+!!! warning
+    This is a warning message.
+
+!!! danger
+    This is a danger alert!
+
+!!! info
+    This is an info box.
+
+!!! success
+    This indicates success!
+
+!!! failure
+    This indicates failure.
+
+!!! question
+    This is a question box.
+
+!!! example
+    This is an example box.
+
+!!! quote
+    This is a quote box.
+```
+
+**Result:**
+
+!!! note
+    This is a note admonition.
+
+!!! tip
+    This is a helpful tip!
+
+!!! warning
+    This is a warning message.
+
+!!! danger
+    This is a danger alert!
+
+!!! info
+    This is an info box.
+
+!!! success
+    This indicates success!
+
+!!! failure
+    This indicates failure.
+
+!!! question
+    This is a question box.
+
+!!! example
+    This is an example box.
+
+!!! quote
+    This is a quote box.
+
+### Custom Titles
+
+```markdown
+!!! note "Custom Note Title"
+    You can customize the title of any admonition.
+
+!!! warning "Important Warning"
+    Make sure to read this carefully!
+```
+
+**Result:**
+
+!!! note "Custom Note Title"
+    You can customize the title of any admonition.
+
+!!! warning "Important Warning"
+    Make sure to read this carefully!
+
+### Collapsible Admonitions
+
+```markdown
+??? note "Click to expand"
+    This content is hidden by default.
+
+!!! note "Always visible"
+    This content is always visible.
+
+???+ tip "Expanded by default"
+    This starts expanded but can be collapsed.
+```
+
+**Result:**
+
+??? note "Click to expand"
+    This content is hidden by default.
+
+!!! note "Always visible"
+    This content is always visible.
+
+???+ tip "Expanded by default"
+    This starts expanded but can be collapsed.
+
+### Admonitions with Multiple Paragraphs
+
+```markdown
+!!! info "Complex Content"
+    You can include multiple paragraphs in admonitions.
+    
+    - Lists work too
+    - Second item
+    
+    ```python
+    # Code blocks are supported
+    def example():
+        return "Hello"
+    ```
+    
+    Even **formatting** and [links](https://example.com) work!
+```
+
+**Result:**
+
+!!! info "Complex Content"
+    You can include multiple paragraphs in admonitions.
+    
+    - Lists work too
+    - Second item
+    
+    ```python
+    # Code blocks are supported
+    def example():
+        return "Hello"
+    ```
+    
+    Even **formatting** and [links](https://example.com) work!
+
+---
+
 ## Blockquotes
 
 ```markdown
